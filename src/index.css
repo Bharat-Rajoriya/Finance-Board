@@ -1,7 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/inter";
+
+*{
+  font-family: "Saira", sans-serif;
+}
 
 @custom-variant dark (&:is(.dark *));
 
